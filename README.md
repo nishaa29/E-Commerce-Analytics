@@ -99,5 +99,7 @@ seed_data.sql
 ### Step 3: Run Analytics Queries
 Run the queries in `sales_analytics_queries.sql` to calculate and view your sales insights:
 ```sql
+sales_analytics_queries.sql
+```
 source /path/to/ecommerce_sales_analytics/sales_analytics_queries.sql;
 ```
