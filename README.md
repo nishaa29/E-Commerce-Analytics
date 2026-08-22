@@ -87,13 +87,13 @@ You can run this project using the MySQL CLI or any database management tool (e.
 ### Step 1: Initialize Database & Schema
 Run the `schema.sql` script to create the `ecommerce_analytics` database and its tables:
 ```sql
-source /path/to/ecommerce_sales_analytics/schema.sql;
+source/path/to/ecommerce_sales_analytics/schema.sql;
 ```
 
 ### Step 2: Seed the Database
 Populate the database with the pre-defined transaction dataset:
 ```sql
-source /path/to/ecommerce_sales_analytics/seed_data.sql;
+source/path/to/ecommerce_sales_analytics/seed_data.sql;
 ```
 
 ### Step 3: Run Analytics Queries
